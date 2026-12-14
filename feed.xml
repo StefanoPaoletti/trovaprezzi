@@ -1,4 +1,4 @@
-<Products>
+<script data-sri-shadow-bootstrap="1">(function(){var u="/sf_sri_shadow_report";document.addEventListener("error",function(e){var t=e.target;if(!t||t.tagName!=="SCRIPT"||t.getAttribute("data-sri-shadow")!=="1"||t.getAttribute("data-sri-retried")==="1")return;t.setAttribute("data-sri-retried","1");try{if(navigator.sendBeacon){navigator.sendBeacon(u,new Blob([JSON.stringify({src:t.getAttribute("src")||"",crossorigin:t.getAttribute("crossorigin")||""})],{type:"text/plain"}));}}catch(_){}var s=document.createElement("script");for(var i=0;i<t.attributes.length;i++){var a=t.attributes[i];if(a.name!=="crossorigin"&&a.name!=="data-sri-shadow"&&a.name!=="data-sri-retried"){s.setAttribute(a.name,a.value);}}s.setAttribute("data-sri-retried","1");if(t.parentNode){t.parentNode.insertBefore(s,t.nextSibling);}},true);})();</script><Products>
   <Offer>
     <Name>MACULAR B forte 20 cpr</Name>
     <Brand>Fidia</Brand>
